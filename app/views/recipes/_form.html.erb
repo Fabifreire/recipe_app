@@ -1,0 +1,13 @@
+<%= form_with model: recipe, class: "mb-3" do |f| %>
+  <div class="mb-3">
+    <%= f.label :name, class: "form-label" %>
+    <%= f.text_field :name, class: "form-control" %>
+  </div>
+
+  <div class="mb-3">
+    <%= f.label :description, class: "form-label" %>
+    <%= f.text_area :description, class: "form-control", rows: 4 %>
+  </div>
+
+  <%= f.submit class: "btn btn-primary" %>
+<% end %>
